@@ -1,0 +1,8 @@
+{
+  "name": "hui-infinite-frames",
+  "version": "1.0.0",
+  "private": false,
+  "scripts": {
+    "test": "node --test tests/render.test.js"
+  }
+}

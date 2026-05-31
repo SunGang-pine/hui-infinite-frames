@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>回</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell" data-hui-app>
+      <section class="workbench" aria-label="回 visual">
+        <div class="title-block">
+          <p>Project</p>
+          <h1>回</h1>
+        </div>
+        <div class="stage-frame" data-stage></div>
+      </section>
+
+      <form class="control-panel" data-controls>
+        <div class="panel-head">
+          <span>PARAMETERS</span>
+          <strong data-output="motion">OFF</strong>
+        </div>
+
+        <div class="preset-row" aria-label="Presets">
+          <button type="button" data-preset="classic">经典</button>
+          <button type="button" data-preset="dense">密集</button>
+          <button type="button" data-preset="tunnel">反相</button>
+          <button type="button" data-preset="deepwell">深井</button>
+          <button type="button" data-preset="breath">呼吸</button>
+          <button type="button" data-preset="scan">扫描</button>
+          <button type="button" data-preset="mobile">竖井</button>
+        </div>
+
+        <label class="control-row">
+          <span>数量</span>
+          <input name="layers" type="range" min="1" max="40" step="1" value="8">
+          <output data-output="layers">8</output>
+        </label>
+
+        <label class="control-row">
+          <span>间距</span>
+          <input name="inset" type="range" min="2" max="80" step="1" value="20">
+          <output data-output="inset">20</output>
+        </label>
+
+        <label class="control-row">
+          <span>厚度</span>
+          <input name="thickness" type="range" min="2" max="80" step="1" value="12">
+          <output data-output="thickness">12</output>
+        </label>
+
+        <label class="control-row">
+          <span>尺寸</span>
+          <input name="size" type="range" min="240" max="900" step="10" value="620">
+          <output data-output="size">620</output>
+        </label>
+
+        <label class="select-row">
+          <span>画幅</span>
+          <select name="aspect">
+            <option value="square">正方</option>
+            <option value="screen">适配屏幕</option>
+            <option value="wide">横屏</option>
+            <option value="tall">竖屏</option>
+          </select>
+        </label>
+
+        <label class="select-row">
+          <span>流向</span>
+          <select name="flow">
+            <option value="inward">向内</option>
+            <option value="outward">向外</option>
+            <option value="bidirectional">双向</option>
+            <option value="static">静止</option>
+          </select>
+        </label>
+
+        <label class="select-row">
+          <span>主题</span>
+          <select name="theme">
+            <option value="paper">黑白</option>
+            <option value="inverse">反白</option>
+            <option value="warm">暖纸</option>
+            <option value="red">红黑</option>
+            <option value="blue">蓝屏</option>
+          </select>
+        </label>
+
+        <div class="readout-row">
+          <span>画布</span>
+          <strong data-output="canvas">620x620</strong>
+        </div>
+
+        <div class="readout-row">
+          <span>进度</span>
+          <strong data-output="progress">0%</strong>
+        </div>
+
+        <label class="control-row">
+          <span>相位</span>
+          <input name="phase" type="range" min="0" max="100" step="1" value="0">
+          <output data-output="phase">0</output>
+        </label>
+
+        <label class="control-row">
+          <span>速度</span>
+          <input name="speed" type="range" min="0" max="6" step="0.1" value="1.2">
+          <output data-output="speed">1.2</output>
+        </label>
+
+        <div class="switches">
+          <label>
+            <input name="multiLayer" type="checkbox" checked>
+            <span>多层套叠</span>
+          </label>
+          <label>
+            <input name="invert" type="checkbox">
+            <span>黑白反转</span>
+          </label>
+          <label>
+            <input name="motion" type="checkbox" checked>
+            <span>自动运动</span>
+          </label>
+        </div>
+
+        <button class="export-button" type="button" data-export-svg>保存 SVG</button>
+        <button class="export-button" type="button" data-export-png>保存 PNG</button>
+        <button class="export-button" type="button" data-record-webm>录制 WebM</button>
+        <button class="export-button" type="button" data-immersive>沉浸观看</button>
+        <button class="export-button" type="button" data-fullscreen>全屏画面</button>
+      </form>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

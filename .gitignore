@@ -1,0 +1,6 @@
+node_modules/
+*.log
+*.webm
+*.png
+*.svg
+!README.md
